@@ -7,13 +7,13 @@ Claude Code のハーネスと AI エージェントを作っています。
 - AI エージェント（12本）
 - その他（2本）
 
-## 知識の木（1本）
+## 知識の木
 
 | 小項目 | リポジトリ | 一言の説明 |
 |---|---|---|
 | LLM の扱い方 | [llm-harness-knowledge-tree](https://github.com/hatohato-lab/llm-harness-knowledge-tree) | LLM の扱い方を、根拠の段階つきで分類した日本語の知識の木（葉326枚） |
 
-## ハーネス（14本）
+## ハーネス
 
 | 小項目 | リポジトリ | 一言の説明 |
 |---|---|---|
@@ -32,7 +32,7 @@ Claude Code のハーネスと AI エージェントを作っています。
 | バージョン監視 | [claude-code-version-guard](https://github.com/hatohato-lab/claude-code-version-guard) | Claude Code の版の遅れを見張る |
 | 作業の分解（スキル） | [claude-code-checklist](https://github.com/hatohato-lab/claude-code-checklist) | 作業を分け、チェックリストと設計書で進める |
 
-## AI エージェント（12本）
+## AI エージェント
 
 | 小項目 | リポジトリ | 一言の説明 |
 |---|---|---|
@@ -49,7 +49,7 @@ Claude Code のハーネスと AI エージェントを作っています。
 | 査読の検出力を採点する（6つの観点） | [harness-lens-reviewer](https://github.com/hatohato-lab/harness-lens-reviewer) | 設計や計画を6つの観点で点検する |
 | 文書の形を検査する | [fractal-spec-agent](https://github.com/hatohato-lab/fractal-spec-agent) | 要件から、設計書と用語集を作る |
 
-## その他（2本）
+## その他
 
 | 小項目 | リポジトリ | 一言の説明 |
 |---|---|---|
